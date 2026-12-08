@@ -1,0 +1,24 @@
+# Nmap 7.99 scan initiated Mon Dec  7 10:21:27 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 21 --script ftp-anon,ftp-syst -oN /home/kali/cybersecurity-projects/metasploitable-assessment/evidence/02-ftp.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0027s latency).
+
+PORT   STATE SERVICE VERSION
+21/tcp open  ftp     vsftpd 2.3.4
+|_ftp-anon: Anonymous FTP login allowed (FTP code 230)
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to 192.168.56.103
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      vsFTPd 2.3.4 - secure, fast, stable
+|_End of status
+MAC Address: 08:00:27:9A:30:B0 (Oracle VirtualBox virtual NIC)
+Service Info: OS: Unix
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec  7 10:21:27 2026 -- 1 IP address (1 host up) scanned in 0.51 seconds
